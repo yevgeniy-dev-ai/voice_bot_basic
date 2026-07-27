@@ -1,0 +1,6 @@
+openai-whisper
+anthropic
+elevenlabs
+python-dotenv
+openai
+groq
